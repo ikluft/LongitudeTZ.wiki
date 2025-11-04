@@ -1,0 +1,3 @@
+The "Natural Time Zones by Longitude" map is kept for display at [docs/world_zone_map-1200.png](https://github.com/ikluft/LongitudeTZ/blob/main/docs/world_zone_map-1200.png) . The tools to generate it are in [tools/map-image/](https://github.com/ikluft/LongitudeTZ/tree/main/tools/map-image) .
+
+<a href="docs/world_zone_map-1200.png"><img src="docs/world_zone_map-1200.png" width="100%" title="Natural Time Zones by Longitude" /></a>
